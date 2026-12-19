@@ -13,6 +13,8 @@ Stewards
 |------|--------|
 | Vipin Bharathan | [vipinsun][vipinsun] |
 | Marcus Brandenburger | [mbrandenburger][mbrandenburger] |
+| Pablo Etcheverry | [giskard09][giskard09] |
+| Sergii Grybniak | [grybniak][grybniak] |
 | Alvaro Picazo | [alvaropicazo][alvaropicazo] |
 
 **Emeritus Stewards**
@@ -33,6 +35,8 @@ If you are interested in becoming a LF Decentralized Trust Lab Steward, please s
 [alvaropicazo]: https://github.com/alvaropicazo
 [anandbanik]: https://github.com/anandbanik
 [essbante-io]: https://github.com/essbante-io
+[giskard09]: https://github.com/giskard09
+[grybniak]: https://github.com/grybniak
 [knagware9]: https://github.com/knagware9
 [lehors]: https://github.com/lehors
 [mbrandenburger]: https://github.com/mbrandenburger
